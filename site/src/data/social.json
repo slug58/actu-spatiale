@@ -9,8 +9,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n3fqqsjt7c2h",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreiauwnwmtxaivne5creoftnz4fmu56nrjxv6w7s7axhpv3pqopebmu",
     "publishedAt": "2026-11-28T22:27:13.643Z",
-    "likes": 8,
-    "reposts": 0,
+    "likes": 20,
+    "reposts": 1,
     "starship": false
   },
   {
@@ -23,7 +23,7 @@
     "url": "https://bsky.app/profile/scottmanley.bsky.social/post/3n3fhrrjf422m",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uwe7uhjncj4ducqvn5xmma7b/bafkreiajx2vpnskfnsi7wn3rq6n6rqyg22rgqtjca65dshckmwdwbbt7da",
     "publishedAt": "2026-11-28T19:46:43.049Z",
-    "likes": 14,
+    "likes": 26,
     "reposts": 1,
     "starship": false
   },
@@ -37,7 +37,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n3exvnh7fe2o",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreicmdgmnteihsbhdfq5cidibwwuct3ql2fui5v5twwjb4nvhu5lyt4",
     "publishedAt": "2026-11-28T15:02:30.556Z",
-    "likes": 3,
+    "likes": 4,
     "reposts": 0,
     "starship": false
   },
@@ -79,7 +79,7 @@
     "url": "https://bsky.app/profile/scottmanley.bsky.social/post/3n3cwss36qk2k",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uwe7uhjncj4ducqvn5xmma7b/bafkreicpolo25kpbzsq27ngk5kzzbnfj6zynlk2l63t623cit45oxpif4e",
     "publishedAt": "2026-11-27T19:37:45.645Z",
-    "likes": 47,
+    "likes": 49,
     "reposts": 9,
     "starship": false
   },
@@ -135,7 +135,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n3c563imvs2s",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreiauktfssk4u5cwv2shqskvvjyz33i3pxr6b4pf5vqsk4atkh7c25m",
     "publishedAt": "2026-11-27T11:58:51.246Z",
-    "likes": 110,
+    "likes": 111,
     "reposts": 7,
     "starship": false
   },
@@ -149,7 +149,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n3c2dazxzc2t",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreid3enlldwcrjrv6czblczexelrggrhvykns7c7kltaijmrzhlnf6a",
     "publishedAt": "2026-11-27T11:08:00.044Z",
-    "likes": 111,
+    "likes": 112,
     "reposts": 10,
     "starship": false
   },
@@ -177,7 +177,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n3bt7uc2ek2d",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreidnbqcgognu3ryvdesjvvpxayfhte3hzj6mwgbiobdzgz74rzaupm",
     "publishedAt": "2026-11-27T09:00:49.641Z",
-    "likes": 273,
+    "likes": 276,
     "reposts": 65,
     "starship": false
   },
@@ -261,7 +261,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n3a2c3bcys26",
     "image": null,
     "publishedAt": "2026-11-26T16:01:57.339Z",
-    "likes": 36,
+    "likes": 37,
     "reposts": 6,
     "starship": false
   },
@@ -303,7 +303,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n35ujdcsvk2e",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreidgpr2vt3rlh2ehks76ten5w7g72ge76akah735jonjjaqblnnsai",
     "publishedAt": "2026-11-25T19:13:22.846Z",
-    "likes": 166,
+    "likes": 167,
     "reposts": 15,
     "starship": false
   },
@@ -317,7 +317,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n35qlu7ruk2e",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayqfmy2p54vqgekrcz5zzykhl/bafkreigwv6l7pnd2rptkrdzknphweg7aqki3bio6ec6txfmxtut42rkynq/thumbnail.jpg",
     "publishedAt": "2026-11-25T18:03:12.944Z",
-    "likes": 764,
+    "likes": 766,
     "reposts": 297,
     "starship": false
   },

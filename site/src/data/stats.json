@@ -1,10 +1,10 @@
 {
-  "total": 27,
+  "total": 28,
   "completed": 24,
   "success": 16,
   "partial": 3,
   "failure": 5,
-  "upcoming": 3,
+  "upcoming": 4,
   "integratedSuccessRate": 66.7,
   "integratedFlights": 15,
   "byVehicle": [
@@ -19,6 +19,6 @@
       "success": 10
     }
   ],
-  "nextLaunchId": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
+  "nextLaunchId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
   "lastLaunchId": "0f867f0c-5422-4d44-93b8-d7faaae7019b"
 }

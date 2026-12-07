@@ -1,10 +1,10 @@
 {
-  "total": 28,
+  "total": 29,
   "completed": 24,
   "success": 16,
   "partial": 3,
   "failure": 5,
-  "upcoming": 4,
+  "upcoming": 5,
   "integratedSuccessRate": 66.7,
   "integratedFlights": 15,
   "byVehicle": [

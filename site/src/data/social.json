@@ -1,5 +1,103 @@
 [
   {
+    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4shhvkbuk2c",
+    "platform": "bluesky",
+    "author": "NASASpaceflight.com",
+    "handle": "nasaspaceflight.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
+    "text": "Here is our expected stream schedule for both the lead-up to Starship Flight 16 and during the mission itself. As with Flight 15, it's subject to change depending on how the mission progresses, but here's our plan.\n\nyoutube.com/@NASASpacefl...",
+    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4shhvkbuk2c",
+    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreia3w5c5znvklrssdebrkaiup4kd3kzh7ur2ox6q6z727lgvn4iw7i",
+    "publishedAt": "2026-12-16T17:10:59.549Z",
+    "likes": 0,
+    "reposts": 0,
+    "starship": true
+  },
+  {
+    "id": "at://did:plc:7xquoqkwbmnuga7lccq7noms/app.bsky.feed.post/3n4shc5fpek2e",
+    "platform": "bluesky",
+    "author": "Jeff Foust",
+    "handle": "jfoust.bsky.social",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7xquoqkwbmnuga7lccq7noms/bafkreidvv6ztszza62wt6cr3heym5q63t3or7jnmzi6uy6noboxhbc3caq",
+    "text": "The NASA authorization act is the 25th of 26 bills the House is scheduled to take up today under suspension of the rules (no amendments, limited debate time, 2/3rds approval of those voting) today. democraticwhip.house.gov/floor-resour...",
+    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4shc5fpek2e",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7xquoqkwbmnuga7lccq7noms/bafkreies2s6mmcumb2q3riymbavfusqkytavk2lx2mxl5aahlx72ue5abq",
+    "publishedAt": "2026-12-16T17:07:45.541Z",
+    "likes": 2,
+    "reposts": 0,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4sgzrg5vg27",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life www.space.com/astronomy/ex...",
+    "url": "https://bsky.app/profile/space.com/post/3n4sgzrg5vg27",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreido4gimerzcntva2orengianbeepfitfnmw3t7h36bf3c7ye3b2om",
+    "publishedAt": "2026-12-16T17:03:03.750Z",
+    "likes": 1,
+    "reposts": 0,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4sbm54st224",
+    "platform": "bluesky",
+    "author": "European Space Agency",
+    "handle": "esa.int",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreiaj4ng5nwiv6hkptuzo4ijlgifxc7tptrwag6advsmjx2fohkwtfu",
+    "text": "\"Europe has made a historic decision.\"\n\nOur Director General, @josefaschbacher.esa.int, said that in Rome at #IMM26\n\nMinisters have asked us to prepare for a future where Europe has its own way to fly astronauts. And to go further on the Moon and Mars.\n\nNow we get to work.",
+    "url": "https://bsky.app/profile/esa.int/post/3n4sbm54st224",
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayqfmy2p54vqgekrcz5zzykhl/bafkreih7d7gtdv3p6stzmu6sim5eoa4ldxdkyu3tzao5rcs5x42d6begfm/thumbnail.jpg",
+    "publishedAt": "2026-12-16T15:26:02.345Z",
+    "likes": 97,
+    "reposts": 14,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4sabo3gco2a",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026 www.space.com/stargazing/m...",
+    "url": "https://bsky.app/profile/space.com/post/3n4sabo3gco2a",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreidz4ws5tmyckuqx2lmewvpjpthz4pobxhdkbxmtvaxlwwfn5ebqyu",
+    "publishedAt": "2026-12-16T15:02:12.750Z",
+    "likes": 1,
+    "reposts": 0,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4rzohufai2i",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "Building blocks of life found in samples of asteroid Bennu that NASA returned to Earth www.space.com/astronomy/as...",
+    "url": "https://bsky.app/profile/space.com/post/3n4rzohufai2i",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiebhv7a4lz424un6yqzsjcuddjr6st5umrh2f3hf56fjvermp3csi",
+    "publishedAt": "2026-12-16T13:04:05.741Z",
+    "likes": 4,
+    "reposts": 0,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4rsw6vsk42l",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots www.space.com/astronomy/ja...",
+    "url": "https://bsky.app/profile/space.com/post/3n4rsw6vsk42l",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreihnbqtftgb7j2orzwlkzoooeqkhy7hpili6z7yplpndekl6hcyvem",
+    "publishedAt": "2026-12-16T11:03:08.741Z",
+    "likes": 8,
+    "reposts": 0,
+    "starship": false
+  },
+  {
     "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4qtjuofbk2n",
     "platform": "bluesky",
     "author": "NASASpaceflight.com",
@@ -9,8 +107,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4qtjuofbk2n",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreif6vcts44ukfzi7xcgbfcox5eogxuzseqr55sbyvshkhdlwkvzjlu/thumbnail.jpg",
     "publishedAt": "2026-12-16T01:41:30.439Z",
-    "likes": 32,
-    "reposts": 7,
+    "likes": 47,
+    "reposts": 8,
     "starship": true
   },
   {
@@ -65,8 +163,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4q3xz66l22a",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreiawjoi4yiwfq5dsnzytj3wi3ke5syrqphy5okkuxx72xzyv7va3wm",
     "publishedAt": "2026-12-15T18:39:56.646Z",
-    "likes": 32,
-    "reposts": 5,
+    "likes": 36,
+    "reposts": 6,
     "starship": true
   },
   {
@@ -79,7 +177,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4q2ylw6ls2a",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreid5ypd6xcw5azd577lzjn4sab4cnp33bzongmrbzsjwemq7u2xqh4/thumbnail.jpg",
     "publishedAt": "2026-12-15T18:22:21.843Z",
-    "likes": 9,
+    "likes": 10,
     "reposts": 1,
     "starship": true
   },
@@ -107,22 +205,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pxegm6bk24",
     "image": null,
     "publishedAt": "2026-12-15T17:17:24.845Z",
-    "likes": 82,
-    "reposts": 13,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4pwmnelob2x",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "The 8 best space and sci-fi games on Nintendo Switch 2 www.space.com/entertainmen...",
-    "url": "https://bsky.app/profile/space.com/post/3n4pwmnelob2x",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibrk7ecaaxkadx2g6qfxb5pfsydocr43r4vclqb3dannx6eb2lw2q",
-    "publishedAt": "2026-12-15T17:04:04.241Z",
-    "likes": 2,
-    "reposts": 0,
+    "likes": 91,
+    "reposts": 15,
     "starship": false
   },
   {
@@ -135,8 +219,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4puvzz5ik2h",
     "image": null,
     "publishedAt": "2026-12-15T16:33:31.743Z",
-    "likes": 58,
-    "reposts": 9,
+    "likes": 69,
+    "reposts": 10,
     "starship": false
   },
   {
@@ -149,7 +233,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pur6q2qs24",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreicrf556flnw4uphsyu3tosyhxq3myizmvvoyqssowz5xbvh5acnuu",
     "publishedAt": "2026-12-15T16:30:58.043Z",
-    "likes": 141,
+    "likes": 152,
     "reposts": 17,
     "starship": false
   },
@@ -163,36 +247,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pr3w6fhs2x",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreibnvrcje4m3r7npfnvcafoqklmz4dot2xgt6lyxfqzn2kk3xjgp2a",
     "publishedAt": "2026-12-15T15:25:18.251Z",
-    "likes": 69,
+    "likes": 73,
     "reposts": 6,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4ppshzegq2b",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026 www.space.com/space-explor...",
-    "url": "https://bsky.app/profile/space.com/post/3n4ppshzegq2b",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreihkozbnjusscylxk26ge4u3ke6ksqbhfb6zcihzkhuolqt33ndimi",
-    "publishedAt": "2026-12-15T15:02:03.351Z",
-    "likes": 4,
-    "reposts": 0,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4pj3wmfmn2b",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration www.space.com/space-explor...",
-    "url": "https://bsky.app/profile/space.com/post/3n4pj3wmfmn2b",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreigpmnmjlmoihd4nbag3k33txgb5e6nqxsophuz43f3s5eak3al4qe",
-    "publishedAt": "2026-12-15T13:02:04.142Z",
-    "likes": 9,
-    "reposts": 2,
     "starship": false
   },
   {
@@ -219,22 +275,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pd272fqs2d",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayqfmy2p54vqgekrcz5zzykhl/bafkreibokbh67auulcejywsh4jnuxf4hlb6hycmcfi5gamgvrokdxkdz5e/thumbnail.jpg",
     "publishedAt": "2026-12-15T11:13:45.851Z",
-    "likes": 93,
+    "likes": 97,
     "reposts": 9,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4pcfeuoyj2u",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace www.space.com/astronomy/bl...",
-    "url": "https://bsky.app/profile/space.com/post/3n4pcfeuoyj2u",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiecmrrmhih7n4mha7vnad2v6wpj7wt2vi6oq7ot7c4nxavnfvm574",
-    "publishedAt": "2026-12-15T11:02:05.151Z",
-    "likes": 2,
-    "reposts": 0,
     "starship": false
   },
   {
@@ -294,20 +336,6 @@
     "starship": true
   },
   {
-    "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4ncmva3is2a",
-    "platform": "bluesky",
-    "author": "European Space Agency",
-    "handle": "esa.int",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreiaj4ng5nwiv6hkptuzo4ijlgifxc7tptrwag6advsmjx2fohkwtfu",
-    "text": "Europe’s next chapter in space starts with the decisions we make today 🌍🚀",
-    "url": "https://bsky.app/profile/esa.int/post/3n4ncmva3is2a",
-    "image": null,
-    "publishedAt": "2026-12-14T16:01:00.154Z",
-    "likes": 70,
-    "reposts": 4,
-    "starship": false
-  },
-  {
     "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4n7vt5bfk23",
     "platform": "bluesky",
     "author": "NASASpaceflight.com",
@@ -317,22 +345,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4n7vt5bfk23",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreifex7slvmtslgvgpk45fbcdv3bjwu4nmptabj2njha7bq4chhheh4/thumbnail.jpg",
     "publishedAt": "2026-12-14T15:12:18.155Z",
-    "likes": 23,
+    "likes": 24,
     "reposts": 2,
-    "starship": true
-  },
-  {
-    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4mhxnqc5s2a",
-    "platform": "bluesky",
-    "author": "NASASpaceflight.com",
-    "handle": "nasaspaceflight.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
-    "text": "Starship Booster 24 has rolled towards the Roberts Road Giga Bay for pre-testing processing after being removed from You'll Thank Me Later at the KSC Turn Basin, ahead of its historic first launch from LC-39A in the coming weeks. \nnsf.live/spacecoast",
-    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4mhxnqc5s2a",
-    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreigymduygb4l72jhgtreluwn5uf26zqnv6t7h3k3lj5c2n77qxuxee/thumbnail.jpg",
-    "publishedAt": "2026-12-14T08:03:52.848Z",
-    "likes": 22,
-    "reposts": 0,
     "starship": true
   },
   {

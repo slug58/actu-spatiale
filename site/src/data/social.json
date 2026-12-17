@@ -1,5 +1,89 @@
 [
   {
+    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4uirbq32s2t",
+    "platform": "bluesky",
+    "author": "NASASpaceflight.com",
+    "handle": "nasaspaceflight.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
+    "text": "Overnight at Starbase, Starship Ship 45 returned home to Mega Bay 2, after a eventful trip to Massey's test site, that included multiple cryo tests, and a small fire at the test site. With Starship operations now on two coasts, it remains to be seen what flight S45 will fly on, and from where.",
+    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4uirbq32s2t",
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreicj7zwxoxqwte6st6sjdzeepteu52ptbhecjw54fxjmrm3ma47h5a/thumbnail.jpg",
+    "publishedAt": "2026-12-17T12:39:27.155Z",
+    "likes": 4,
+    "reposts": 0,
+    "starship": true
+  },
+  {
+    "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4ugt6qah22q",
+    "platform": "bluesky",
+    "author": "European Space Agency",
+    "handle": "esa.int",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreiaj4ng5nwiv6hkptuzo4ijlgifxc7tptrwag6advsmjx2fohkwtfu",
+    "text": "Almost time for liftoff 🚀 After months of preparations, Europe's next weather satellite launches in just a few hours. MetOp-SG-B1 is ready for its journey to space aboard Ariane 6. \nStay tuned for the launch today at 01:36 CET",
+    "url": "https://bsky.app/profile/esa.int/post/3n4ugt6qah22q",
+    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreihstpathglzc5gmamfrgd5kqhylhmx7zj476unhklp2tjhfmpjhnq",
+    "publishedAt": "2026-12-17T12:04:46.851Z",
+    "likes": 84,
+    "reposts": 13,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4udijvh3s27",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star' www.space.com/astronomy/st...",
+    "url": "https://bsky.app/profile/space.com/post/3n4udijvh3s27",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreifvsdnkab33ztxcyt54eythenerikrwi72m3n3ngru5krxchjlr7q",
+    "publishedAt": "2026-12-17T11:05:03.854Z",
+    "likes": 6,
+    "reposts": 1,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4u7icewe22t",
+    "platform": "bluesky",
+    "author": "NASASpaceflight.com",
+    "handle": "nasaspaceflight.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
+    "text": "Starship Booster 24, once again in its vertical state, passing by the Kennedy Space Center Vertical Assembly Building on its way to the historic Launch Complex 39A for the first time.\nwww.youtube.com/watch?v=a4EL...",
+    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4u7icewe22t",
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreicgkuy63ukp4tc4w562aze4ww4lnz4d7lspsshifd5dwk6gyucble/thumbnail.jpg",
+    "publishedAt": "2026-12-17T09:53:22.441Z",
+    "likes": 8,
+    "reposts": 1,
+    "starship": true
+  },
+  {
+    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4tvcejpec2h",
+    "platform": "bluesky",
+    "author": "NASASpaceflight.com",
+    "handle": "nasaspaceflight.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
+    "text": "LAUNCH! SpaceX Falcon 9 B1093-19 launches USSF-491 from SLC-4E, Vandenberg Space Force Base.",
+    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4tvcejpec2h",
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreiffinprrclyfkwcf2yinwpzpipcar5rglgaoxobql33p66tdxmqnq/thumbnail.jpg",
+    "publishedAt": "2026-12-17T06:51:04.847Z",
+    "likes": 9,
+    "reposts": 1,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4tuoo6dol2j",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos) www.space.com/space-explor...",
+    "url": "https://bsky.app/profile/space.com/post/3n4tuoo6dol2j",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreignm3j5t7t6m3fdvzvpcdvdirg4ysl4c5i7phrwwoeez7qzkndxtm",
+    "publishedAt": "2026-12-17T06:40:03.449Z",
+    "likes": 1,
+    "reposts": 0,
+    "starship": false
+  },
+  {
     "id": "at://did:plc:7xquoqkwbmnuga7lccq7noms/app.bsky.feed.post/3n4tmwgoff22e",
     "platform": "bluesky",
     "author": "Jeff Foust",
@@ -9,8 +93,8 @@
     "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4tmwgoff22e",
     "image": null,
     "publishedAt": "2026-12-17T04:21:13.841Z",
-    "likes": 9,
-    "reposts": 0,
+    "likes": 14,
+    "reposts": 1,
     "starship": false
   },
   {
@@ -23,7 +107,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4tgzxzwf224",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreiamklfuyufmzskvsdpmu6mioxp7uubzbvpeeaoe6j6o5pejonoqje/thumbnail.jpg",
     "publishedAt": "2026-12-17T02:35:56.347Z",
-    "likes": 4,
+    "likes": 9,
     "reposts": 0,
     "starship": true
   },
@@ -37,8 +121,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4tcwypkek2u",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreigm6f36wc3lxb57jhceallyrhy33rd5i5gtifzbvmyc4fw6kqgywa",
     "publishedAt": "2026-12-17T01:22:36.151Z",
-    "likes": 16,
-    "reposts": 4,
+    "likes": 33,
+    "reposts": 8,
     "starship": false
   },
   {
@@ -51,7 +135,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4t3xx4mss2o",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreihblrxrbzpdxxtz6kp6njfwepo4k6y73umelnr3vnv2jwu2imryv4/thumbnail.jpg",
     "publishedAt": "2026-12-16T23:17:52.661Z",
-    "likes": 6,
+    "likes": 9,
     "reposts": 0,
     "starship": true
   },
@@ -108,7 +192,7 @@
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreifwx4wi7vlsflcq4c7mytpib3qqicpabxgpfilatlwiikjgqjvdd4",
     "publishedAt": "2026-12-16T19:04:03.657Z",
     "likes": 4,
-    "reposts": 0,
+    "reposts": 1,
     "starship": false
   },
   {
@@ -149,7 +233,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4sklwgsr22c",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreigcp7bg7iwqthkf22ncfz6jx3vvws5ushngdryvypkbcunvgtzr7q",
     "publishedAt": "2026-12-16T18:06:56.744Z",
-    "likes": 17,
+    "likes": 18,
     "reposts": 0,
     "starship": true
   },
@@ -177,7 +261,7 @@
     "url": "https://bsky.app/profile/scottmanley.bsky.social/post/3n4sjsda7l224",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Auwe7uhjncj4ducqvn5xmma7b/bafkreibtohannj3c4xt2ppaf5gvbsm2b6mwrnpsgjzfk7mf7pe6ka4uyrm/thumbnail.jpg",
     "publishedAt": "2026-12-16T17:52:37.441Z",
-    "likes": 27,
+    "likes": 28,
     "reposts": 2,
     "starship": false
   },
@@ -191,23 +275,9 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4sj5nyqzs2j",
     "image": null,
     "publishedAt": "2026-12-16T17:41:02.051Z",
-    "likes": 66,
+    "likes": 73,
     "reposts": 8,
     "starship": false
-  },
-  {
-    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4shhvkbuk2c",
-    "platform": "bluesky",
-    "author": "NASASpaceflight.com",
-    "handle": "nasaspaceflight.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
-    "text": "Here is our expected stream schedule for both the lead-up to Starship Flight 16 and during the mission itself. As with Flight 15, it's subject to change depending on how the mission progresses, but here's our plan.\n\nyoutube.com/@NASASpacefl...",
-    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4shhvkbuk2c",
-    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreia3w5c5znvklrssdebrkaiup4kd3kzh7ur2ox6q6z727lgvn4iw7i",
-    "publishedAt": "2026-12-16T17:10:59.549Z",
-    "likes": 10,
-    "reposts": 1,
-    "starship": true
   },
   {
     "id": "at://did:plc:7xquoqkwbmnuga7lccq7noms/app.bsky.feed.post/3n4shc5fpek2e",
@@ -224,20 +294,6 @@
     "starship": false
   },
   {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4sgzrg5vg27",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life www.space.com/astronomy/ex...",
-    "url": "https://bsky.app/profile/space.com/post/3n4sgzrg5vg27",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreido4gimerzcntva2orengianbeepfitfnmw3t7h36bf3c7ye3b2om",
-    "publishedAt": "2026-12-16T17:03:03.750Z",
-    "likes": 7,
-    "reposts": 0,
-    "starship": false
-  },
-  {
     "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4sbm54st224",
     "platform": "bluesky",
     "author": "European Space Agency",
@@ -247,51 +303,9 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4sbm54st224",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayqfmy2p54vqgekrcz5zzykhl/bafkreih7d7gtdv3p6stzmu6sim5eoa4ldxdkyu3tzao5rcs5x42d6begfm/thumbnail.jpg",
     "publishedAt": "2026-12-16T15:26:02.345Z",
-    "likes": 148,
-    "reposts": 23,
+    "likes": 164,
+    "reposts": 27,
     "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4sabo3gco2a",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026 www.space.com/stargazing/m...",
-    "url": "https://bsky.app/profile/space.com/post/3n4sabo3gco2a",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreidz4ws5tmyckuqx2lmewvpjpthz4pobxhdkbxmtvaxlwwfn5ebqyu",
-    "publishedAt": "2026-12-16T15:02:12.750Z",
-    "likes": 2,
-    "reposts": 1,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4qtjuofbk2n",
-    "platform": "bluesky",
-    "author": "NASASpaceflight.com",
-    "handle": "nasaspaceflight.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
-    "text": "We have no confirmation of what's happening, but there appears to be some kind of fire at the Massey's test site, where Ship 45 was preparing to undergo cryo testing.\n\n🎥: nsf.live/starbase",
-    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4qtjuofbk2n",
-    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreif6vcts44ukfzi7xcgbfcox5eogxuzseqr55sbyvshkhdlwkvzjlu/thumbnail.jpg",
-    "publishedAt": "2026-12-16T01:41:30.439Z",
-    "likes": 51,
-    "reposts": 10,
-    "starship": true
-  },
-  {
-    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4q3xz66l22a",
-    "platform": "bluesky",
-    "author": "NASASpaceflight.com",
-    "handle": "nasaspaceflight.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
-    "text": "🚨BREAKING NEWS🚨 \nThe Federal Aviation Administration has granted SpaceX an updated launch licence ahead of Starship Flight 16, clearing the last major regulatory approval ahead of launch currently scheduled for Sunday, December 20, NET 3:00 p.m. CST / 21:00 UTC.\ndrs.faa.gov/browse/excel...",
-    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4q3xz66l22a",
-    "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreiawjoi4yiwfq5dsnzytj3wi3ke5syrqphy5okkuxx72xzyv7va3wm",
-    "publishedAt": "2026-12-15T18:39:56.646Z",
-    "likes": 37,
-    "reposts": 6,
-    "starship": true
   },
   {
     "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4pxegm6bk24",
@@ -303,7 +317,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pxegm6bk24",
     "image": null,
     "publishedAt": "2026-12-15T17:17:24.845Z",
-    "likes": 94,
+    "likes": 96,
     "reposts": 15,
     "starship": false
   },
@@ -317,7 +331,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4puvzz5ik2h",
     "image": null,
     "publishedAt": "2026-12-15T16:33:31.743Z",
-    "likes": 69,
+    "likes": 72,
     "reposts": 10,
     "starship": false
   },
@@ -331,7 +345,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pur6q2qs24",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreicrf556flnw4uphsyu3tosyhxq3myizmvvoyqssowz5xbvh5acnuu",
     "publishedAt": "2026-12-15T16:30:58.043Z",
-    "likes": 155,
+    "likes": 157,
     "reposts": 17,
     "starship": false
   },
@@ -345,7 +359,7 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pr3w6fhs2x",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreibnvrcje4m3r7npfnvcafoqklmz4dot2xgt6lyxfqzn2kk3xjgp2a",
     "publishedAt": "2026-12-15T15:25:18.251Z",
-    "likes": 73,
+    "likes": 75,
     "reposts": 6,
     "starship": false
   },
@@ -359,22 +373,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pge35rod2d",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreigu3akjt7b4knoyhgn7rmts2kcxjbw5ulxm362egexz2n5346lo4q",
     "publishedAt": "2026-12-15T12:12:58.948Z",
-    "likes": 43,
+    "likes": 46,
     "reposts": 7,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4pd272fqs2d",
-    "platform": "bluesky",
-    "author": "European Space Agency",
-    "handle": "esa.int",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreiaj4ng5nwiv6hkptuzo4ijlgifxc7tptrwag6advsmjx2fohkwtfu",
-    "text": "Today, ministers from ESA Member States, like Adolfo Urso, meet at #IMM26 to discuss Europe’s next steps in space exploration 🚀",
-    "url": "https://bsky.app/profile/esa.int/post/3n4pd272fqs2d",
-    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayqfmy2p54vqgekrcz5zzykhl/bafkreibokbh67auulcejywsh4jnuxf4hlb6hycmcfi5gamgvrokdxkdz5e/thumbnail.jpg",
-    "publishedAt": "2026-12-15T11:13:45.851Z",
-    "likes": 97,
-    "reposts": 9,
     "starship": false
   },
   {

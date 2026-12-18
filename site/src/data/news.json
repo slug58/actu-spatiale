@@ -1,5 +1,14 @@
 [
   {
+    "id": 41482,
+    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+    "source": "Spaceflight Now",
+    "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+    "publishedAt": "2026-12-18T02:17:01Z"
+  },
+  {
     "id": 41435,
     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
@@ -259,14 +268,5 @@
     "source": "NASASpaceflight",
     "summary": "After more than a decade of development in many forms, SpaceX’s Starship is slated to…",
     "publishedAt": "2026-09-27T16:59:56Z"
-  },
-  {
-    "id": 40108,
-    "title": "Flight 14 waits on approval as a near-term manifest sketches Starship’s next steps",
-    "url": "https://www.nasaspaceflight.com/2026/09/flight-14-starships-forward-path/",
-    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/09/NSF-2026-09-26-04-55-29-205.jpg",
-    "source": "NASASpaceflight",
-    "summary": "With Flight 14 being Starship’s first intended orbital mission, a near-term manifest is already pointing…",
-    "publishedAt": "2026-09-26T04:01:59Z"
   }
 ]

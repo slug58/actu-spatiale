@@ -1,5 +1,61 @@
 [
   {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4zthenfpo2i",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) www.space.com/space-explor...",
+    "url": "https://bsky.app/profile/space.com/post/3n4zthenfpo2i",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiaeztfy5xysydtvygroot3ivixjgv7v4awuf7shao5kwtwypfpgim",
+    "publishedAt": "2026-12-19T15:34:03.649Z",
+    "likes": 1,
+    "reposts": 0,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4zrrq26yd2b",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "Will we ever be able to accurately predict the northern lights? www.space.com/stargazing/a...",
+    "url": "https://bsky.app/profile/space.com/post/3n4zrrq26yd2b",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreic7sy5bfiqbg6k3h24q5mj7yxlgggcylkktffhiclk5rnlrndwm4m",
+    "publishedAt": "2026-12-19T15:04:03.143Z",
+    "likes": 3,
+    "reposts": 1,
+    "starship": false
+  },
+  {
+    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4zl35rarr2a",
+    "platform": "bluesky",
+    "author": "Space.com",
+    "handle": "space.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
+    "text": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live www.space.com/space-explor...",
+    "url": "https://bsky.app/profile/space.com/post/3n4zl35rarr2a",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreidobbvoeoynchec77so3h55cynpryywldddldebpdo4rppx6mumni",
+    "publishedAt": "2026-12-19T13:04:03.148Z",
+    "likes": 3,
+    "reposts": 1,
+    "starship": true
+  },
+  {
+    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4zi5djftc2r",
+    "platform": "bluesky",
+    "author": "NASASpaceflight.com",
+    "handle": "nasaspaceflight.com",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
+    "text": "For the 16th time, we have a flight ready Starship Full Stack, as Ship 43 was lifted on top of Booster 23 at Starbase Launch Pad 2, ahead of their launch, currently scheduled for tomorrow, Sunday, December 20th, as early as 3:00 p.m. CST / 21:00 UTC.\nnsf.live/starbase",
+    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4zi5djftc2r",
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreialzxw4dnoct7wwncqiaxuxr2naohz4iyer4vxw2sxqxekcwelql4/thumbnail.jpg",
+    "publishedAt": "2026-12-19T12:11:36.942Z",
+    "likes": 13,
+    "reposts": 0,
+    "starship": true
+  },
+  {
     "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4zfedlerc2r",
     "platform": "bluesky",
     "author": "NASASpaceflight.com",
@@ -9,7 +65,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4zfedlerc2r",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreie7s6lh6enfm6zdk5vxcloi4txmdjuqvuuh5if7ncyhexrlmnlud4/thumbnail.jpg",
     "publishedAt": "2026-12-19T11:21:50.752Z",
-    "likes": 5,
+    "likes": 9,
     "reposts": 2,
     "starship": false
   },
@@ -23,7 +79,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n4zeazmilx2u",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreic2ijtf6b2rve7xqrsj25gooqhjxlpspiw2fmgzbc34kcxbuu44va",
     "publishedAt": "2026-12-19T11:02:04.042Z",
-    "likes": 1,
+    "likes": 3,
     "reposts": 0,
     "starship": false
   },
@@ -37,7 +93,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4zbqayy5s2r",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreibgso2weze56ksuoncv5iy7cuua2od7arzzgs4b3i5e3snu7v3wzu",
     "publishedAt": "2026-12-19T10:16:56.039Z",
-    "likes": 10,
+    "likes": 16,
     "reposts": 0,
     "starship": true
   },
@@ -51,7 +107,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4z7xohnzc2r",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreiebjasz3mnryn67dqezjipobluccht5d52r4nr63b5o36h35iy75y/thumbnail.jpg",
     "publishedAt": "2026-12-19T09:45:19.255Z",
-    "likes": 6,
+    "likes": 11,
     "reposts": 1,
     "starship": true
   },
@@ -65,7 +121,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4yuvyjirk2f",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreic6ykcnyvgopvgkju5ipozghljvj6xqepeljwe4ccmt7lfxyfkjdu/thumbnail.jpg",
     "publishedAt": "2026-12-19T06:27:28.443Z",
-    "likes": 8,
+    "likes": 12,
     "reposts": 0,
     "starship": true
   },
@@ -79,7 +135,7 @@
     "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4ycjlb2r22j",
     "image": null,
     "publishedAt": "2026-12-19T00:58:23.651Z",
-    "likes": 29,
+    "likes": 30,
     "reposts": 5,
     "starship": false
   },
@@ -93,7 +149,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4yabdz4yc2e",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreicy42gvs4ecief2z6du2spw452vcahiujfkoaa745uez4zlanltdu/thumbnail.jpg",
     "publishedAt": "2026-12-19T00:18:00.853Z",
-    "likes": 16,
+    "likes": 18,
     "reposts": 1,
     "starship": true
   },
@@ -107,7 +163,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n4xytn6taq2i",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibh45r7pcputdab4jie7mheflhowlahe34j4lxngdggqxdwmyyh6m",
     "publishedAt": "2026-12-18T22:05:04.151Z",
-    "likes": 1,
+    "likes": 2,
     "reposts": 0,
     "starship": false
   },
@@ -121,7 +177,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n4xwm3leeh2u",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreif5oe5ymiqnckt6h7xub5wjayi5vwhvs567nguddzzffc2uf3auce",
     "publishedAt": "2026-12-18T21:25:03.247Z",
-    "likes": 2,
+    "likes": 3,
     "reposts": 1,
     "starship": false
   },
@@ -149,7 +205,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n4xuwi72xv2x",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreialzdyk7udvukmoeszic6bwzlnisakk4ais6jbioq67fkg22gqr2a",
     "publishedAt": "2026-12-18T20:55:04.553Z",
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "starship": true
   },
@@ -163,7 +219,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4xtn3346k2y",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreihqfr77ilte2um5b6umrfglf5z4gepfrm6uko65chhexvypsd4tuq/thumbnail.jpg",
     "publishedAt": "2026-12-18T20:31:55.753Z",
-    "likes": 17,
+    "likes": 18,
     "reposts": 0,
     "starship": true
   },
@@ -177,36 +233,8 @@
     "url": "https://bsky.app/profile/space.com/post/3n4xqjavgc22i",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiepofzcedommpkayrano2346gricuqopamzieomobqieo4anx3h5i",
     "publishedAt": "2026-12-18T19:36:05.650Z",
-    "likes": 5,
+    "likes": 6,
     "reposts": 0,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4xotk3z6324",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object www.space.com/astronomy/st...",
-    "url": "https://bsky.app/profile/space.com/post/3n4xotk3z6324",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibkkhim35fu3fimdnsohuqaeg62mn6pem4spgablikpeqylwnuatq",
-    "publishedAt": "2026-12-18T19:06:03.353Z",
-    "likes": 4,
-    "reposts": 0,
-    "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4xlib2rpo2r",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan www.space.com/astronomy/sa...",
-    "url": "https://bsky.app/profile/space.com/post/3n4xlib2rpo2r",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreicqz2z2ju7szt4tbepowg4moiy4fmvqbuz53hwy2v2i7d5fammsty",
-    "publishedAt": "2026-12-18T18:06:03.643Z",
-    "likes": 8,
-    "reposts": 3,
     "starship": false
   },
   {
@@ -219,37 +247,9 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4xd7s2njc2l",
     "image": null,
     "publishedAt": "2026-12-18T15:38:25.156Z",
-    "likes": 47,
-    "reposts": 4,
+    "likes": 48,
+    "reposts": 5,
     "starship": false
-  },
-  {
-    "id": "at://did:plc:7rwabpmvyln22hq5vbsuq2ks/app.bsky.feed.post/3n4xbgnrajq27",
-    "platform": "bluesky",
-    "author": "Space.com",
-    "handle": "space.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreibbrpiowjkruo7nzpvvrourod264ryytnaobknqb4mpvqk4qacafa",
-    "text": "Super Heavy at KSC for 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026 www.space.com/space-explor...",
-    "url": "https://bsky.app/profile/space.com/post/3n4xbgnrajq27",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreianjyyzhpc5ceos5ivs6nhiaaz52hwxdtov4kpzy3lnspcvweltai",
-    "publishedAt": "2026-12-18T15:06:13.057Z",
-    "likes": 2,
-    "reposts": 0,
-    "starship": true
-  },
-  {
-    "id": "at://did:plc:yifpqamzwvp3g4szr44mz37r/app.bsky.feed.post/3n4xast7w5s23",
-    "platform": "bluesky",
-    "author": "NASASpaceflight.com",
-    "handle": "nasaspaceflight.com",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreic7pwkmzswncacrgd7sp2zpyfdzijbvn5ai4sznhcj6b6wi7vjx54",
-    "text": "Join us 🔴LIVE🔴 NOW from NASA's Kennedy Space Center in Florida  as SpaceX conducts the first tanking test of Super Heavy Booster 24 at Launch Complex 39A . \nwww.youtube.com/watch?v=HK1o...",
-    "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n4xast7w5s23",
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreicbnqlaor2mv4vbsdkc5rxxnefmtn5jfgjoutcddrzhrspziss364",
-    "publishedAt": "2026-12-18T14:55:11.141Z",
-    "likes": 14,
-    "reposts": 2,
-    "starship": true
   },
   {
     "id": "at://did:plc:yqfmy2p54vqgekrcz5zzykhl/app.bsky.feed.post/3n4ugt6qah22q",
@@ -373,8 +373,8 @@
     "url": "https://bsky.app/profile/esa.int/post/3n4pur6q2qs24",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yqfmy2p54vqgekrcz5zzykhl/bafkreicrf556flnw4uphsyu3tosyhxq3myizmvvoyqssowz5xbvh5acnuu",
     "publishedAt": "2026-12-15T16:30:58.043Z",
-    "likes": 158,
-    "reposts": 17,
+    "likes": 159,
+    "reposts": 18,
     "starship": false
   },
   {

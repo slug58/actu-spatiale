@@ -581,8 +581,8 @@
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "flightNumber": 16,
-    "net": "2026-12-20T21:00:00Z",
-    "netPrecision": "MIN",
+    "net": "2026-12-20T21:01:29Z",
+    "netPrecision": "SEC",
     "status": "Go",
     "statusName": "Go for Launch",
     "statusDescription": "Current T-0 confirmed by official or reliable sources.",
@@ -597,7 +597,7 @@
     "missionType": "Communications",
     "orbit": "Low Earth Orbit",
     "failReason": null,
-    "webcastLive": false
+    "webcastLive": true
   },
   {
     "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",

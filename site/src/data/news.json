@@ -1,5 +1,14 @@
 [
   {
+    "id": 41516,
+    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+    "source": "Spaceflight Now",
+    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+    "publishedAt": "2026-12-20T14:24:25Z"
+  },
+  {
     "id": 41514,
     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
@@ -259,14 +268,5 @@
     "source": "Spaceflight Now",
     "summary": "The Super Heavy first stage booster, generating some 16 million pounds of thrust — twice the power of NASA's Space Launch System moon rocket — rapidly accelerated as it consumed propellant and lost weight, climbing out of the thick lower atmosphere along a southeasterly trajectory.",
     "publishedAt": "2026-09-28T20:40:02Z"
-  },
-  {
-    "id": 40131,
-    "title": "Starship Achieves Orbit for the First Time",
-    "url": "https://spacepolicyonline.com/news/starship-achieves-orbit-for-the-first-time/",
-    "image": "https://spacepolicyonline.com/wp-content/uploads/2026/09/IFT14-liftoff-Sep-28-26-300x169.png",
-    "source": "SpacePolicyOnline.com",
-    "summary": "The flight did not go exactly as planned, but SpaceX’s Starship Integrated Flight Test-14 did make it into orbit for the first time today and deployed 26 operational Starlink V3 […]",
-    "publishedAt": "2026-09-28T17:52:11Z"
   }
 ]

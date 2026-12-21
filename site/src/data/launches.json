@@ -597,7 +597,7 @@
     "missionType": "Communications",
     "orbit": "Low Earth Orbit",
     "failReason": null,
-    "webcastLive": true
+    "webcastLive": false
   },
   {
     "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",

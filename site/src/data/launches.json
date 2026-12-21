@@ -581,11 +581,11 @@
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "flightNumber": 16,
-    "net": "2026-12-21T21:01:35Z",
+    "net": "2026-12-21T21:13:56Z",
     "netPrecision": "SEC",
-    "status": "Go",
-    "statusName": "Go for Launch",
-    "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+    "status": "Deployed",
+    "statusName": "Payload Deployed",
+    "statusDescription": "Deployment of the payload(s) has been confirmed.",
     "vehicle": "Starship",
     "prototype": false,
     "pad": "Orbital Launch Pad 2",
@@ -597,7 +597,7 @@
     "missionType": "Communications",
     "orbit": "Low Earth Orbit",
     "failReason": null,
-    "webcastLive": false
+    "webcastLive": true
   },
   {
     "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",

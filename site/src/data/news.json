@@ -1,5 +1,14 @@
 [
   {
+    "id": 41524,
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+    "source": "NASA",
+    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+    "publishedAt": "2026-12-21T19:56:24Z"
+  },
+  {
     "id": 41516,
     "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
@@ -259,14 +268,5 @@
     "source": "Space Scout",
     "summary": "Although technical issues cut the mission short, Starship achieved most of its objectives, including its first deployment of an operational payload into orbit.",
     "publishedAt": "2026-09-29T15:13:22Z"
-  },
-  {
-    "id": 40135,
-    "title": "Starship returns to Earth; rocket splashes down north of Hawaii after three-hour flight",
-    "url": "https://spaceflightnow.com/2026/09/28/starship-returns-to-earth-rocket-splashes-down-north-of-hawaii-after-three-hour-flight/",
-    "image": "http://spaceflightnow.com/wp-content/uploads/2026/09/20260928_Starship_Flight-14.jpeg",
-    "source": "Spaceflight Now",
-    "summary": "The Super Heavy first stage booster, generating some 16 million pounds of thrust — twice the power of NASA's Space Launch System moon rocket — rapidly accelerated as it consumed propellant and lost weight, climbing out of the thick lower atmosphere along a southeasterly trajectory.",
-    "publishedAt": "2026-09-28T20:40:02Z"
   }
 ]

@@ -1,12 +1,12 @@
 {
   "total": 29,
-  "completed": 24,
-  "success": 16,
+  "completed": 25,
+  "success": 17,
   "partial": 3,
   "failure": 5,
   "upcoming": 4,
-  "integratedSuccessRate": 66.7,
-  "integratedFlights": 15,
+  "integratedSuccessRate": 68.8,
+  "integratedFlights": 16,
   "byVehicle": [
     {
       "vehicle": "Starship Prototype",
@@ -15,10 +15,10 @@
     },
     {
       "vehicle": "Starship",
-      "flights": 15,
-      "success": 10
+      "flights": 16,
+      "success": 11
     }
   ],
   "nextLaunchId": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-  "lastLaunchId": "0f867f0c-5422-4d44-93b8-d7faaae7019b"
+  "lastLaunchId": "82873f6f-dc68-46bd-a3cb-456a3871ed27"
 }

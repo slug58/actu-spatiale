@@ -1,5 +1,23 @@
 [
   {
+    "id": 41544,
+    "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X.jpeg",
+    "source": "NASASpaceflight",
+    "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…",
+    "publishedAt": "2026-12-22T22:59:33Z"
+  },
+  {
+    "id": 41541,
+    "title": "Starship Demonstrates Full Reusability on Flight 16",
+    "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+    "image": "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
+    "source": "SpacePolicyOnline.com",
+    "summary": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+    "publishedAt": "2026-12-22T21:09:42Z"
+  },
+  {
     "id": 41530,
     "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
     "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
@@ -250,23 +268,5 @@
     "source": "NASASpaceflight",
     "summary": "SpaceX is advancing toward its next two Starship missions as the company looks to close…",
     "publishedAt": "2026-10-18T16:31:04Z"
-  },
-  {
-    "id": 40369,
-    "title": "Ship 40 Back At Starbase After Surprise Reentry Survival",
-    "url": "https://spacepolicyonline.com/news/ship-40-back-at-starbase-after-surprise-reentry-survival/",
-    "image": "https://spacepolicyonline.com/wp-content/uploads/2026/07/Starship-intact-ocean-July-24-26-300x173.jpg",
-    "source": "SpacePolicyOnline.com",
-    "summary": "The Starship second stage of SpaceX’s Integrated Flight Test-13 is back at Starbase, TX after surprisingly surviving splashdown in the Indian Ocean in July. To date, it is the only […]",
-    "publishedAt": "2026-10-14T00:40:42Z"
-  },
-  {
-    "id": 40170,
-    "title": "Starship makes orbit, Flight 15 preps in full swing",
-    "url": "https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/",
-    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/09/Ship-41-and-Booster-21-Liftoff-for-Flight-14-scaled.jpg",
-    "source": "NASASpaceflight",
-    "summary": "SpaceX made significant strides in the Starship program during Flight 14. Booster 21, despite losing…",
-    "publishedAt": "2026-09-30T15:17:07Z"
   }
 ]

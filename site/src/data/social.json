@@ -9,7 +9,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n5j4s47nsr2i",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreihsxpxsvcankc27gu2i5ihapqwraga3w4gxjvaflpjw3a52spr7q4",
     "publishedAt": "2026-12-25T17:31:03.047Z",
-    "likes": 2,
+    "likes": 3,
     "reposts": 0,
     "starship": false
   },
@@ -23,8 +23,8 @@
     "url": "https://bsky.app/profile/space.com/post/3n5j35kgzgc2x",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreihycecqrbjkppomxa4hnboyvrehzlnslw4xja2o47kbpqlakscs2i",
     "publishedAt": "2026-12-25T17:01:39.645Z",
-    "likes": 2,
-    "reposts": 0,
+    "likes": 6,
+    "reposts": 1,
     "starship": false
   },
   {
@@ -37,7 +37,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n5iz7phrqw2j",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreie3hpu3qru3y7zu6bkamlpvwr7pehh5njqm62djwqiku5wzyp63im",
     "publishedAt": "2026-12-25T16:27:04.646Z",
-    "likes": 3,
+    "likes": 4,
     "reposts": 1,
     "starship": false
   },
@@ -51,7 +51,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n5ixisq4g32u",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreidep2mrfpsluimjxaczaxl4apeavk7lstdal67scq672trybj2vey",
     "publishedAt": "2026-12-25T15:56:22.748Z",
-    "likes": 2,
+    "likes": 3,
     "reposts": 0,
     "starship": false
   },
@@ -79,7 +79,7 @@
     "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n5hcm4ks4c2j",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7xquoqkwbmnuga7lccq7noms/bafkreibunlbobfi2dmqodeqxyptaump6mw3vxwquzo24kmdqn3343wo3ou",
     "publishedAt": "2026-12-25T00:09:45.963Z",
-    "likes": 17,
+    "likes": 20,
     "reposts": 7,
     "starship": false
   },
@@ -149,7 +149,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n5greeg5nh2u",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiddijfwpt3qegpn42dnvswqim45kwnkxhx6abtqpmcvxkcbok52pe",
     "publishedAt": "2026-12-24T19:01:11.041Z",
-    "likes": 10,
+    "likes": 11,
     "reposts": 3,
     "starship": false
   },
@@ -275,7 +275,7 @@
     "url": "https://bsky.app/profile/scottmanley.bsky.social/post/3n5btqps3zk2a",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Auwe7uhjncj4ducqvn5xmma7b/bafkreiaacyx54hnw7piu7sgaopr47gwytywzboaglesmootqihojfqb5si/thumbnail.jpg",
     "publishedAt": "2026-12-22T20:00:36.547Z",
-    "likes": 91,
+    "likes": 92,
     "reposts": 13,
     "starship": true
   },
@@ -527,8 +527,8 @@
     "url": "https://bsky.app/profile/scottmanley.bsky.social/post/3n4iasfp7yc2j",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Auwe7uhjncj4ducqvn5xmma7b/bafkreifv2ci5ceaf75r42u7ycghaayozk6r7cmh72wvpw6xjpyxbfzz57e/thumbnail.jpg",
     "publishedAt": "2026-12-12T15:44:58.650Z",
-    "likes": 44,
-    "reposts": 3,
+    "likes": 45,
+    "reposts": 4,
     "starship": false
   }
 ]

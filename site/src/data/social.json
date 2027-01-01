@@ -9,7 +9,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n62ogpc5ti2l",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreiblf6ls23eq7usye4dqfshxsaq5ev7gz6jydveg5rsffd4jtomyoq",
     "publishedAt": "2027-01-01T17:02:03.342Z",
-    "likes": 0,
+    "likes": 3,
     "reposts": 0,
     "starship": false
   },
@@ -23,7 +23,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n62mr2owni2i",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreihmu5fuihwano7okilnywutuqpzrzy2e6ouvmsg5rof26jclkcasi",
     "publishedAt": "2027-01-01T16:32:02.954Z",
-    "likes": 4,
+    "likes": 6,
     "reposts": 1,
     "starship": true
   },
@@ -37,7 +37,7 @@
     "url": "https://bsky.app/profile/space.com/post/3n62l2kxbdq27",
     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7rwabpmvyln22hq5vbsuq2ks/bafkreic65oqswohjnlw6fqu5uh6omkwgtqmindcy42bo4jn7a6akstkli4",
     "publishedAt": "2027-01-01T16:01:34.853Z",
-    "likes": 2,
+    "likes": 5,
     "reposts": 2,
     "starship": false
   },
@@ -51,8 +51,8 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5yvvo2x4c23",
     "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yifpqamzwvp3g4szr44mz37r/bafkreicydhnfpt7gebqakaqiujstbeuj4m74d2uevic4jrtumxfxtzi54y",
     "publishedAt": "2027-01-01T00:10:22.850Z",
-    "likes": 32,
-    "reposts": 6,
+    "likes": 41,
+    "reposts": 8,
     "starship": false
   },
   {
@@ -65,7 +65,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5ypkowllc2x",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreidvqas2xudfq2momcrc5puib5z3mclkcniwh4ji5nzw7xvsqbc3fy/thumbnail.jpg",
     "publishedAt": "2026-12-31T22:16:54.150Z",
-    "likes": 21,
+    "likes": 26,
     "reposts": 0,
     "starship": true
   },
@@ -79,7 +79,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5yey3fojk22",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreicfwigpiciepew65wds5octvt6lcukcpnunok4v4kpb72xunud3za/thumbnail.jpg",
     "publishedAt": "2026-12-31T19:07:31.852Z",
-    "likes": 50,
+    "likes": 54,
     "reposts": 9,
     "starship": false
   },
@@ -93,7 +93,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5yc5druuc2l",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreih3wdaon3sn44547fwhtzmgzdlqm3w2kqixovh35ecjx3qegcomm4/thumbnail.jpg",
     "publishedAt": "2026-12-31T18:16:46.445Z",
-    "likes": 22,
+    "likes": 24,
     "reposts": 1,
     "starship": true
   },
@@ -177,7 +177,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5wfdsbnec2q",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreidjh264k6aw3a2ckyjw5gxbtlf4dtfof4hjkzaxf54kbkxmrybtoq/thumbnail.jpg",
     "publishedAt": "2026-12-31T00:08:43.944Z",
-    "likes": 21,
+    "likes": 24,
     "reposts": 3,
     "starship": true
   },
@@ -191,7 +191,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5vtd6hag22h",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreicfdlyztnqzlczo2rz7bvuzr22fjoffvse423ev64wr6tsd44kera/thumbnail.jpg",
     "publishedAt": "2026-12-30T18:46:16.753Z",
-    "likes": 34,
+    "likes": 35,
     "reposts": 3,
     "starship": true
   },
@@ -205,7 +205,7 @@
     "url": "https://bsky.app/profile/nasaspaceflight.com/post/3n5vrxlpohc2h",
     "image": "https://video.bsky.app/watch/did%3Aplc%3Ayifpqamzwvp3g4szr44mz37r/bafkreie4gylfgjhgmzl4kkr4odvy4du4xtjmremzxzzqbxjago2is7o3oy/thumbnail.jpg",
     "publishedAt": "2026-12-30T18:21:54.352Z",
-    "likes": 10,
+    "likes": 11,
     "reposts": 1,
     "starship": true
   },
